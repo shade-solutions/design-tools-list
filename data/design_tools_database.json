@@ -2,7 +2,7 @@
   "meta": {
     "source": "https://www.toools.design/",
     "created_date": "2025-01-23",
-    "total_tools": 1693,
+    "total_tools": 1694,
     "description": "A comprehensive database of design tools with images and detailed information"
   },
   "categories": {
@@ -13400,6 +13400,18 @@
             "AI",
             "Automation",
             "Design"
+          ]
+        },
+        {
+          "name": "Banana Pro AI",
+          "description": "Browser-based 4K AI image generator and conversational photo editor with consistent characters, legible text rendering, and background and lighting edits for product shots, thumbnails and ad creatives.",
+          "image": "https://bananaproai.app/logo.png",
+          "url": "https://bananaproai.app/",
+          "pricing": "FREEMIUM",
+          "use_cases": [
+            "AI",
+            "Image Generation",
+            "Photo Editing"
           ]
         },
         {
