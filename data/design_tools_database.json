@@ -2,7 +2,7 @@
   "meta": {
     "source": "https://www.toools.design/",
     "created_date": "2025-01-23",
-    "total_tools": 1693,
+    "total_tools": 1694,
     "description": "A comprehensive database of design tools with images and detailed information"
   },
   "categories": {
@@ -11638,6 +11638,18 @@
       "name": "AI Tools",
       "description": "AI-powered design and creative tools",
       "tools": [
+        {
+          "name": "Tatany AI Tattoo Generator",
+          "description": "Browser-based AI tattoo generator that turns a written idea, memory, name or reference image into original tattoo designs in 12 styles including fine line, Japanese, blackwork, realism and watercolor, with body placement, built-in lettering, Remix and Try-on previews. One free standard generation daily with no sign-up; optional credit packs add 2K HD output, private designs and watermark-free downloads.",
+          "image": "https://www.google.com/s2/favicons?domain=tatany.app&sz=180",
+          "url": "https://tatany.app/ai-tattoo-generator",
+          "pricing": "FREEMIUM",
+          "use_cases": [
+            "AI",
+            "Tattoo Design",
+            "Image Generation"
+          ]
+        },
         {
           "name": "AdCreative.aiGenerate",
           "description": "ad banners, texts, photoshoots, and videos that outperform those of your competitors.",
