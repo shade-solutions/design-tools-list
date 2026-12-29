@@ -2,7 +2,7 @@
   "meta": {
     "source": "https://www.toools.design/",
     "created_date": "2025-01-23",
-    "total_tools": 1693,
+    "total_tools": 1694,
     "description": "A comprehensive database of design tools with images and detailed information"
   },
   "categories": {
@@ -13400,6 +13400,18 @@
             "AI",
             "Automation",
             "Design"
+          ]
+        },
+        {
+          "name": "Nano Banana 3",
+          "description": "Browser-based AI photo editor and 8K image generator with smart layer decomposition, transparent PNG cutouts, multi-image character and product consistency, and precision typography for editable e-commerce and design visuals.",
+          "image": "https://nanabanana3.com/logo.png",
+          "url": "https://nanabanana3.com/",
+          "pricing": "FREEMIUM",
+          "use_cases": [
+            "AI",
+            "Image Generation",
+            "Photo Editing"
           ]
         },
         {
